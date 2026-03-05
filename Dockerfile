@@ -1,0 +1,1 @@
+FROM langchain/langchain:latest
